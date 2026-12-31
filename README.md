@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="https://github.com/cbuntingde/ForeverNotices/actions/workflows/validate.yml"><img alt="Validate addon" src="https://github.com/cbuntingde/ForeverNotices/actions/workflows/validate.yml/badge.svg"></a>
   <img alt="World of Warcraft Forever 1.60.1" src="https://img.shields.io/badge/WoW%20Forever-1.60.1-orange.svg">
   <img alt="Interface 16001" src="https://img.shields.io/badge/Interface-16001-blue.svg">
   <img alt="Lua 5.1" src="https://img.shields.io/badge/Lua-5.1-blue.svg">
