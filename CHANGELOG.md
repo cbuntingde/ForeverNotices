@@ -1,12 +1,13 @@
 # Changelog
 
-## 0.3.1 (unreleased local preview)
+## 0.3.1 (2026-12-31, pre-release)
 
 - Disabled fresh presets on non-English clients because they match English aura names, and show an editor note directing those users to Spellbook or Active auras.
 - Added short unavailable reasons (No aura data, Restricted data, Duration hidden) to the rule list and `/fn status`.
 - Stopped the notice HUD `OnUpdate` script while no notices are active and skipped the core refresh loop while monitoring is paused.
 - Added a conditional library-backed UI test step to CI and regression tests for locale presets, unavailable reasons, and idle update gating.
 - Added the MIT License, `.gitattributes`, README banner and badges, clearly labeled concept mockups under `docs/images/`, and `tools/generate_docs_assets.py` to regenerate documentation assets. Genuine in-game screenshots remain pending.
+- Published as GitHub pre-release `v0.3.1` with runtime-only asset `ForeverNotices-0.3.1.zip`; live in-game checks remain pending.
 
 ## 0.3.0 (unreleased local preview)
 

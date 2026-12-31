@@ -12,7 +12,7 @@
 
 Personal, configurable aura reminders for World of Warcraft Forever. Pick a known spell or an active aura, then get a clean notice near the center of the screen that fades away when a buff is missing, present, or about to expire.
 
-**Version 0.3.1 - local preview.** Target: Forever 1.60.1 (interface 16001). Licensed under the [MIT License](LICENSE). LibForeverUI is optional; the addon uses the Signature window, panel surfaces, typography, inputs, checkboxes, dropdowns and buttons from LibForeverUI 0.19.0 when available, with a native fallback. A responsive content canvas fits inside the shared window.
+**Version 0.3.1 - [GitHub pre-release](https://github.com/cbuntingde/ForeverNotices/releases/tag/v0.3.1).** Target: Forever 1.60.1 (interface 16001). Offline checks pass; live in-game checks are still pending (see [STATUS.md](STATUS.md)). Licensed under the [MIT License](LICENSE). LibForeverUI is optional; the addon uses the Signature window, panel surfaces, typography, inputs, checkboxes, dropdowns and buttons from LibForeverUI 0.19.0 when available, with a native fallback. A responsive content canvas fits inside the shared window.
 
 ## Contents
 
@@ -26,7 +26,7 @@ Personal, configurable aura reminders for World of Warcraft Forever. Pick a know
 
 ## Installation
 
-Extract the ZIP in `dist/` into the game's `_forever_/Interface/AddOns` directory so that `ForeverNotices/ForeverNotices.toc` is directly inside the AddOns folder. Alternatively, from the development project, run the provided installer in PowerShell after closing the game:
+Download `ForeverNotices-0.3.1.zip` from the [v0.3.1 pre-release](https://github.com/cbuntingde/ForeverNotices/releases/tag/v0.3.1) and extract it into the game's `_forever_/Interface/AddOns` directory so that `ForeverNotices/ForeverNotices.toc` is directly inside the AddOns folder. The same ZIP is built locally in `dist/`; use the runtime-only ZIP, not GitHub's auto-generated source archives, which contain development files. Alternatively, from the development project, run the provided installer in PowerShell after closing the game:
 
 ```powershell
 .\tools\Install-ForeverNotices.ps1
