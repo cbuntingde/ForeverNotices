@@ -1,0 +1,25 @@
+name: Validate addon
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lua 5.1
+        run: sudo apt-get update && sudo apt-get install -y lua5.1
+      - name: Test and package
+        run: |
+          for f in ForeverNotices/*.lua; do luac5.1 -p "$f" || exit 1; done
+          lua5.1 tests/model.lua
+          lua5.1 tests/ui.lua
+      - name: Library-backed headless UI test
+        run: |
+          if [ -d ../LibForeverUI/LibForeverUI ]; then
+            lua5.1 tests/ui.lua ../LibForeverUI/LibForeverUI
+          else
+            echo "LibForeverUI sibling checkout not present; skipping library-backed UI test."
+          fi
+      - name: Package
+        run: python3 tools/package.py

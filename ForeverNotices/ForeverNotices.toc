@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: ForeverNotices
+## Notes: Personal buff, debuff and aura reminders.
+## Author: Chris Bunting
+## Version: 0.3.1
+## AllowLoadGameType: camelot
+## SavedVariables: ForeverNoticesDB
+## OptionalDeps: LibForeverUI
+## IconTexture: Interface\AddOns\ForeverNotices\ForeverNoticesIcon
+
+Model.lua
+Auras.lua
+Core.lua
+UI.lua
+
