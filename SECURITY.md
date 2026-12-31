@@ -11,4 +11,4 @@ This addon is passive. Do not add secure-action workarounds, protected clicks, b
 
 ## Reporting
 
-Until a public repository and reporting route are established, report security concerns directly to the project owner. Include the build, addon version, minimal reproduction and whether restrictions were active; redact character and account identifiers. Do not attach `SavedVariables/ForeverNotices.lua` or other personal data.
+Report security concerns through the public repository at https://github.com/cbuntingde/ForeverNotices using private vulnerability reporting if available, or directly to the project owner. Include the build, addon version, minimal reproduction and whether restrictions were active; redact character and account identifiers. Do not attach `SavedVariables/ForeverNotices.lua` or other personal data.
